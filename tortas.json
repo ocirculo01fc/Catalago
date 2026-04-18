@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Torta de Limão",
+    "preco": "65,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Torta Holandesa",
+    "preco": "72,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Torta de Morango",
+    "preco": "68,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Torta de Chocolate",
+    "preco": "70,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Torta de Maracujá",
+    "preco": "62,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Torta de Doce de Leite",
+    "preco": "68,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Torta Prestígio",
+    "preco": "75,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Torta de Nozes",
+    "preco": "78,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Torta de Maçã",
+    "preco": "60,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Torta Floresta Negra",
+    "preco": "72,00",
+    "categoria": "Tortas",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  }
+]

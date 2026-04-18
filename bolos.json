@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Bolo de Cenoura com Chocolate",
+    "preco": "45,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo de Chocolate",
+    "preco": "48,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Bolo de Morango com Chantilly",
+    "preco": "52,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo Red Velvet",
+    "preco": "55,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo de Limão",
+    "preco": "42,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo de Coco",
+    "preco": "40,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo Prestígio",
+    "preco": "50,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Bolo de Laranja",
+    "preco": "38,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo de Milho",
+    "preco": "35,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Bolo de Brigadeiro",
+    "preco": "53,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  }
+]

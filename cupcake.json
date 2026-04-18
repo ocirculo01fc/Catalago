@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Cupcake de Chocolate",
+    "preco": "8,00",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Cupcake de Baunilha",
+    "preco": "7,50",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake Red Velvet",
+    "preco": "9,00",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake de Morango",
+    "preco": "8,50",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake de Cenoura",
+    "preco": "7,80",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake de Oreo",
+    "preco": "9,50",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Cupcake de Limão",
+    "preco": "8,00",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake de Brigadeiro",
+    "preco": "9,00",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Cupcake de Coco",
+    "preco": "7,70",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Cupcake de Paçoca",
+    "preco": "8,80",
+    "categoria": "Cupcake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  }
+]

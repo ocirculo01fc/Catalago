@@ -1,0 +1,15 @@
+[
+  {
+    "nome": "Milkshake de Chocolate",
+    "preco": "12,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+
+  {
+    "nome": "Bolo de Morango",
+    "preco": "35,00",
+    "categoria": "Bolos",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  }
+]

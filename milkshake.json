@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Milkshake de Chocolate",
+    "preco": "12,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Milkshake de Morango",
+    "preco": "13,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Milkshake de Baunilha",
+    "preco": "11,50",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Milkshake de Oreo",
+    "preco": "15,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Milkshake de Ovomaltine",
+    "preco": "14,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Milkshake de Banana",
+    "preco": "12,50",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Milkshake de Nutella",
+    "preco": "16,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Milkshake Napolitano",
+    "preco": "13,50",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Milkshake de Paçoca",
+    "preco": "14,50",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Milkshake de Café",
+    "preco": "13,00",
+    "categoria": "Milkshake",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  }
+]

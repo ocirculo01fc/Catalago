@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Brigadeiro Tradicional",
+    "preco": "3,50",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Brigadeiro de Leite Ninho",
+    "preco": "4,00",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Brigadeiro de Pistache",
+    "preco": "4,50",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Brigadeiro de Paçoca",
+    "preco": "4,00",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Brigadeiro de Coco (Beijinho)",
+    "preco": "3,80",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Brigadeiro de Nutella",
+    "preco": "4,80",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Brigadeiro de Morango",
+    "preco": "4,20",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Brigadeiro de Churros",
+    "preco": "4,30",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  },
+  {
+    "nome": "Brigadeiro Branco",
+    "preco": "3,90",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3176/3176363.png"
+  },
+  {
+    "nome": "Brigadeiro de Ovomaltine",
+    "preco": "4,50",
+    "categoria": "Brigadeiro",
+    "img": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png"
+  }
+]

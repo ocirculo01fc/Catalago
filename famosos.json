@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Bolo de Chocolate",
+    "descricao": "Nosso campeão de vendas 🍫",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtFFSw8vtgAQXDp4_51Fs3UDXuUlZ14SbIIKS9EoLwBA&s=10",
+    "preco": "R$ 8,00"
+  },
+  {
+    "nome": "Brigadeiro Gourmet",
+    "descricao": "Tradicional e irresistível 😋",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeawNQe-qwKXd2ZgJBbx74Z4afs3lxxuScX8xhYlPd9Q&s=10",
+    "preco": "R$ 4,00"
+  },
+  {
+    "nome": "Milkshake de Morango",
+    "descricao": "Refrescante e cremoso 🍓",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcCybxeRFLEuSX13sNntW-FQxvmyjS4XMaj1qTQH-HFA&s=10",
+    "preco": "R$ 12,00"
+  }
+]
